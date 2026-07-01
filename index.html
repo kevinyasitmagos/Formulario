@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Equipos Favoritos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Registro de Equipos Favoritos</h1>
+
+        <form id="formulario">
+
+            <div class="grupo">
+                <label for="nombre">Nombre</label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Escribe tu nombre">
+
+                <small class="error" id="errorNombre"></small>
+            </div>
+
+            <div class="grupo">
+                <label for="comentario">¿Por qué es tu equipo favorito?</label>
+
+                <textarea
+                    id="comentario"
+                    rows="4"
+                    placeholder="Escribe tu respuesta"></textarea>
+
+                <small class="error" id="errorComentario"></small>
+            </div>
+
+            <div class="grupo">
+                <label for="equipo">Equipo favorito</label>
+
+                <select id="equipo">
+                    <option value="">Selecciona un equipo</option>
+                    <option>América</option>
+                    <option>Chivas</option>
+                    <option>Cruz Azul</option>
+                    <option>Pumas</option>
+                    <option>Tigres</option>
+                    <option>Monterrey</option>
+                    <option>Real Madrid</option>
+                    <option>Barcelona</option>
+                    <option>Manchester City</option>
+                    <option>Liverpool</option>
+                </select>
+
+                <small class="error" id="errorEquipo"></small>
+            </div>
+
+            <div class="grupo">
+
+                <label>Tipo de aficionado</label>
+
+                <div class="radio">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="tipo"
+                            value="Casual">
+                        Casual
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="tipo"
+                            value="Fanático">
+                        Fanático
+                    </label>
+
+                </div>
+
+                <small class="error" id="errorTipo"></small>
+
+            </div>
+
+            <div class="grupo">
+
+                <label>
+                    <input
+                        type="checkbox"
+                        id="terminos">
+
+                    Confirmo que la información es correcta.
+                </label>
+
+                <small class="error" id="errorTerminos"></small>
+
+            </div>
+
+            <button type="submit">Registrar</button>
+
+        </form>
+
+        <h2>Registros</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Nombre</th>
+                    <th>Equipo</th>
+                    <th>Tipo</th>
+                    <th>Comentario</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="tablaRegistros">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
